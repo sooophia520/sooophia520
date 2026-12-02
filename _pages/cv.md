@@ -35,7 +35,7 @@ Work experience
                      • Organised test materials and proofread project documents.
   * Supervisor: Lecturer Yun Zhou
  
-* August - September 2026: Project Intern
+* August - September 2026: Intern of Park Operation Division
   * Hangzhou Chengtou Asset Group Co., Ltd., Human Resources Department (sealed)
   * Duties included: Assisted project leads with customer reception, contract drafting, system development, preliminary establishment of the diversified‑business pricing system, and preparation of introduction materials for park leasing projects.
   * Supervisor: Xiwen Zhang, Park Director
